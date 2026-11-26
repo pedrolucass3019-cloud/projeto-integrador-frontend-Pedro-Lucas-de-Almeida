@@ -1,8 +1,11 @@
 ﻿# projeto-integrador-frontend-Pedro-Lucas-de-Almeida
 
-nesse projeto, esta sendo criado uma wiki de avalon le fae o jogo fate grand order.
-ele possui 3 botões que guiam para historias, personagens e quais são as regiões.
+Nesse projeto, esta sendo criado uma wiki de avalon le fae o jogo fate grand order.
+Ele possui 3 botões que guiam para historias, personagens e quais são as regiões.
+São resumos que auxiliam a o leitor a compreender melhor oque se passa na história e quais são suas regiões e personagens.
 ele tem a função de guiar o jogador com as informações do mundo dentro do jogo pois geralmente estão sempre em japonês.
+
+Linguagens utilizadas: HTML, CSS, JAVASCRIPT
 
 CODE REVIEW(SAVIO NATHANNAEL):
 #VISÃO GERAL:
