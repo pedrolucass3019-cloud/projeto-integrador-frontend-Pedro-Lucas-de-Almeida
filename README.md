@@ -7,7 +7,7 @@ ele tem a função de guiar o jogador com as informações do mundo dentro do jo
 
 Linguagens utilizadas: HTML, CSS, JAVASCRIPT
 
-LINK DIRETO: https://pedrolucass3019-cloud.github.io/projeto-integrador-frontend-Pedro-Lucas-de-Almeida/lsotblet6/Html/index.html
+LINK DIRETO: https://pedrolucass3019-cloud.github.io/projeto-integrador-frontend-Pedro-Lucas-de-Almeida/
 
 CODE REVIEW(SAVIO NATHANNAEL):
 #VISÃO GERAL:
