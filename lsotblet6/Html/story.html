@@ -28,6 +28,38 @@
             margin: 50px auto;
             border-radius: 8px;
         }
+                .botao-voltar {
+          display: inline-block;
+          padding: 6px 14px;
+          text-decoration: none;
+          font-family: 'Cinzel', serif;
+          font-weight: bold;
+          font-size: 0.9rem;
+          color: #ffffff;
+          background: rgba(0, 0, 0, 0.55);
+          border: 1px solid rgba(255, 255, 255, 0.5);
+          border-radius: 6px;
+          text-shadow: none;
+          transition: box-shadow 0.2s, background 0.2s;
+        }
+        
+        .botao-voltar:link,
+        .botao-voltar:visited,
+        .botao-voltar:active {
+          color: #ffffff;
+          text-shadow: none;
+        }
+        
+        .botao-voltar:hover,
+        .botao-voltar:focus-visible {
+          color: #ffffff;
+          background: rgba(0, 0, 0, 0.75);
+          text-shadow: none;
+          box-shadow: 0 0 10px rgba(216, 164, 255, 0.6);
+          outline: 2px solid var(--cor-destaque);
+          outline-offset: 2px;
+        }
+        
         h1{
             font-family:'MedievalSharp', cursive;
         }
@@ -36,12 +68,8 @@
 
 <body>
 
-    <header>
-        <a href="index.html">
-            <button>
-                <span class="button_top">Voltar</span>
-            </button>
-        </a>
+    <header style="padding: 20px;">
+        <a class="botao-voltar" href="index.html">Voltar</a>
     </header>
 
     <main>
